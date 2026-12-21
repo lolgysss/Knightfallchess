@@ -1,0 +1,9 @@
+{
+  "name": "knightfall-chess",
+  "version": "1.0.0",
+  "description": "Knightfall Chess website with online multiplayer, Elo ratings and a leaderboard",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "chess.js": "0.10.3", "ws": "8.18.0" }
+}

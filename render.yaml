@@ -1,0 +1,13 @@
+# Render.com blueprint: New → Blueprint → pick this repository → Apply
+services:
+  - type: web
+    name: knightfall-chess
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      # Power Week (online power matches) ends at this moment. Change it any time in Render → Environment.
+      - key: POWER_EVENT_END
+        value: 2027-01-04T23:59:59+01:00
